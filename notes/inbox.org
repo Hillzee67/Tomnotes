@@ -227,7 +227,7 @@ SCHEDULED: <2026-11-30 Mon>
 SCHEDULED: <2026-11-27 Fri>
 *** DONE Hang some Christmas lights
 SCHEDULED: <2026-11-27 Fri>
-*** TODO Finish the Literacy Plan
+*** DONE Finish the Literacy Plan
 SCHEDULED: <2026-11-27 Fri>
 *** TODO PD Day
 SCHEDULED: <2027-04-27 Tue>
