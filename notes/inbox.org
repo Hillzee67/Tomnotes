@@ -235,5 +235,5 @@ SCHEDULED: <2027-04-27 Tue>
 SCHEDULED: <2027-07-19 Mon>
 *** TODO Download student data for the maths tracker
 SCHEDULED: <2026-12-01 Tue>
-*** TODO Talkto fiona about the lit plan
+*** TODO Talk to fiona about the lit plan
 SCHEDULED: <2026-12-01 Tue>
