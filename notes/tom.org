@@ -33,7 +33,7 @@ SCHEDULED: <2026-10-22 Thu>
 SCHEDULED: <2026-09-18> 
 *** Bills Totals
 *** TODO Gas Bill - $342.20
-SCHEDULED: <2026-11-27 Fri>
+SCHEDULED: <2026-11-30 Mon>
 *** DONE Water Bill -$327.27
 SCHEDULED: <2026-11-20 Fri>
 *** DONE Power Bill - $276
