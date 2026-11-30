@@ -192,7 +192,7 @@ SCHEDULED: <2026-11-11 Wed>
 SCHEDULED: <2026-11-10 Tue>
 *** DONE Make the usb's for the meeting
 SCHEDULED: <2026-11-10 Tue>
-*** TODO Finalise the assessment schedule
+*** DONE Finalise the assessment schedule
 SCHEDULED: <2026-11-30 Mon>
 *** DONE Go through the class lists again
 SCHEDULED: <2026-11-11 Wed>
