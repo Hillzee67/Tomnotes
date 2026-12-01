@@ -245,3 +245,5 @@ SCHEDULED: <2026-12-01 Tue>
 SCHEDULED: <2026-12-01 Tue>
 *** TODO Speak with the Tech guy about visitors and printing eg Tom M
 SCHEDULED: <2026-12-04 Fri>
+*** TODO Talk to Ben and Olivia about emailing JoB
+SCHEDULED: <2026-12-03 Thu>
