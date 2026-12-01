@@ -237,7 +237,7 @@ SCHEDULED: <2027-07-19 Mon>
 SCHEDULED: <2026-12-01 Tue>
 *** DONE Talk to fiona about the lit plan
 SCHEDULED: <2026-12-01 Tue>
-*** TODO Finish the Lit plan
+*** DONE Finish the Lit plan
 SCHEDULED: <2026-12-01 Tue>
 *** TODO Upload the dats for rthe turtle tokens app
 SCHEDULED: <2026-12-01 Tue>
