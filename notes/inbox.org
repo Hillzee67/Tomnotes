@@ -249,7 +249,7 @@ SCHEDULED: <2026-12-04 Fri>
 SCHEDULED: <2026-12-03 Thu>
 *** DONE Get relief for Callyn for thursday
 SCHEDULED: <2026-12-02 Wed>
-*** TODO Look after Rm 6
+*** DONE Look after Rm 6
 SCHEDULED: <2026-12-02 Wed 11:30>
 *** TODO Sort out curts t shirt
 SCHEDULED: <2026-12-03 Thu>
