@@ -241,7 +241,7 @@ SCHEDULED: <2026-12-01 Tue>
 SCHEDULED: <2026-12-01 Tue>
 *** TODO Upload the dats for rthe turtle tokens app
 SCHEDULED: <2026-12-01 Tue>
-*** TODO Order Word Origins manual for 2027
+*** DONE Order Word Origins manual for 2027
 SCHEDULED: <2026-12-01 Tue>
 *** TODO Speak with the Tech guy about visitors and printing eg Tom M
 SCHEDULED: <2026-12-04 Fri>
