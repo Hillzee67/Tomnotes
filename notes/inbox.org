@@ -239,7 +239,7 @@ SCHEDULED: <2026-12-01 Tue>
 SCHEDULED: <2026-12-01 Tue>
 *** DONE Finish the Lit plan
 SCHEDULED: <2026-12-01 Tue>
-*** TODO Upload the dats for rthe turtle tokens app
+*** DONE Upload the dats for rthe turtle tokens app
 SCHEDULED: <2026-12-01 Tue>
 *** DONE Order Word Origins manual for 2027
 SCHEDULED: <2026-12-01 Tue>
