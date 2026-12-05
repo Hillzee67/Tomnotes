@@ -262,5 +262,5 @@ SCHEDULED: <2026-12-04 Fri>
 *** TODO Read Reports Rm 10
 *** DONE Talk to Fletcher about the tokens
 SCHEDULED: <2026-12-04 Fri>
-*** TODO Talk to Morgan about Resilience
+*** DONE Talk to Morgan about Resilience
 SCHEDULED: <2026-12-04 Fri>
