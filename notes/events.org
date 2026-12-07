@@ -87,3 +87,5 @@
 <2026-12-06 Sun 10:00>
 *** Board meeting
 <2026-12-08 Tue 07:30>
+*** Staff Meeting
+<2026-12-08 Tue 03:15>
