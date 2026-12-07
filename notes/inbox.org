@@ -256,7 +256,7 @@ SCHEDULED: <2026-12-04 Fri>
 *** DONE Read reports Rm 8
 SCHEDULED: <2026-12-04 Fri>
 *** TODO Read reports Rm 9
-<2026-12-07 Mon>
+SCHEDULED: <2026-12-07 Mon>
 *** TODO Read reports Rm 6
 *** TODO Read Reports Rm 7
 *** TODO Read Reports Rm 5
@@ -268,4 +268,4 @@ SCHEDULED: <2026-12-04 Fri>
 *** TODO Finalise the 5rs
 SCHEDULED: <2026-12-07 Mon>
 *** TODO Fix the turtle tokens
-<2026-12-07 Mon>
+SCHEDULED: <2026-12-07 Mon>
