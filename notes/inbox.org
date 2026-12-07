@@ -271,5 +271,5 @@ SCHEDULED: <2026-12-07 Mon>
 SCHEDULED: <2026-12-07 Mon>
 *** TODO edit Listening on the literacy plans
 SCHEDULED: <2026-12-07 Mon>
-*** TODO Staff meeting
+*** DONE Staff meeting
 <2026-12-08 Tue 15:15>
