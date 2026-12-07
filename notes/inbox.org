@@ -267,7 +267,7 @@ SCHEDULED: <2026-12-04 Fri>
 SCHEDULED: <2026-12-04 Fri>
 *** TODO Finalise the 5rs
 SCHEDULED: <2026-12-07 Mon>
-*** TODO Fix the turtle tokens
+*** DONE Fix the turtle tokens
 SCHEDULED: <2026-12-07 Mon>
 *** TODO edit Listening on the literacy plans
 SCHEDULED: <2026-12-07 Mon>
