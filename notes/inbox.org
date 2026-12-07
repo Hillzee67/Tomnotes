@@ -256,7 +256,7 @@ SCHEDULED: <2026-12-04 Fri>
 *** DONE Read reports Rm 8
 SCHEDULED: <2026-12-04 Fri>
 *** TODO Read reports Rm 9
-SCHEDULED: <2026-12-07 Mon>
+SCHEDULED: <2026-12-08 Tue>
 *** TODO Read reports Rm 6
 *** TODO Read Reports Rm 7
 *** TODO Read Reports Rm 5
@@ -266,10 +266,10 @@ SCHEDULED: <2026-12-04 Fri>
 *** DONE Talk to Morgan about Resilience
 SCHEDULED: <2026-12-04 Fri>
 *** TODO Finalise the 5rs
-SCHEDULED: <2026-12-07 Mon>
+SCHEDULED: <2026-12-08 Tue>
 *** DONE Fix the turtle tokens
 SCHEDULED: <2026-12-07 Mon>
-*** TODO edit Listening on the literacy plans
-SCHEDULED: <2026-12-07 Mon>
+*** TODO edit Listening on the literacy plans and add to Teams
+SCHEDULED: <2026-12-08 Tue>
 *** DONE Staff meeting
 <2026-12-08 Tue 15:15>
