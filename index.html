@@ -97,6 +97,7 @@
     border-color:var(--accent); box-shadow:0 2px 10px rgba(0,0,0,.4); opacity:.9;
   }
   .task.pending{opacity:.55;}
+  .group.drop-target{outline:1px dashed var(--accent); outline-offset:4px; border-radius:6px;}
   .age-badge{font-family:var(--mono); font-size:11px; color:var(--gold); margin-left:6px; white-space:nowrap;}
   .task .meta .file{color:var(--accent-dim);}
   .task.overdue .meta{color:var(--rust);}
@@ -675,8 +676,18 @@ function dayLabel(d, offset){
 // Local-only changes that haven't been confirmed by GitHub yet. If a full
 // refresh lands while one is still saving, these keep it from briefly
 // snapping back to how the file looked before the change.
-const pendingDone = new Set();   // "file::line" of tasks checked off locally
-const pendingOrder = {};         // "file::line" -> order value dragged locally
+// Each entry remembers which operation (op) put it there, so that operation
+// can always clear exactly its own entries — even if a save that adds a line
+// has since renumbered the keys.
+const pendingDone = new Map();   // "file::line" -> {op}                 tasks checked off locally
+const pendingOrder = new Map();  // "file::line" -> {op, value}          order dragged locally
+const pendingDate = new Map();   // "file::line" -> {op, field, value}   day change dragged locally
+let pendingOpId = 0;
+function clearPendingOp(op){
+  [pendingDone, pendingOrder, pendingDate].forEach(m => {
+    Array.from(m).forEach(([k, v]) => { if (v.op === op) m.delete(k); });
+  });
+}
 let agendaRenderDeferred = false;
 
 // Re-renders the Agenda only if it's what's on screen (a background save
@@ -686,6 +697,16 @@ function renderAgendaIfVisible(){
   if (currentTab !== 'agenda') return;
   if (dragState){ agendaRenderDeferred = true; return; }
   renderAgenda();
+}
+
+// Re-applies local changes GitHub hasn't confirmed yet to freshly parsed tasks.
+function applyPendingOverlays(list){
+  list.forEach(t => {
+    const key = t.file + '::' + t.lineIndex;
+    if (pendingDone.has(key)) t.state = 'DONE';
+    const po = pendingOrder.get(key); if (po) t.order = po.value;
+    const pd = pendingDate.get(key); if (pd) t[pd.field] = pd.value;
+  });
 }
 
 let refreshPromise = null;
@@ -712,11 +733,7 @@ async function doRefreshAgenda(){
     entries.forEach(e => {
       if (fileCache[e.path]) all.push(...parseOrgFile(e.path, fileCache[e.path].content));
     });
-    all.forEach(t => {
-      const key = t.file + '::' + t.lineIndex;
-      if (pendingDone.has(key)) t.state = 'DONE';
-      if (key in pendingOrder) t.order = pendingOrder[key];
-    });
+    applyPendingOverlays(all);
     tasksCache = all;
     setStatus('ok', `synced ${new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})}`);
   }catch(e){
@@ -840,14 +857,14 @@ function taskRow(t, cls, occurrenceDate){
 
 function group(cls, label, items){
   if (!items.length) return '';
-  return `<section class="group ${cls}"><h2>${label}</h2>${items.map(t => taskRow(t, cls)).join('')}</section>`;
+  return `<section class="group ${cls}" data-kind="${cls}"><h2>${label}</h2>${items.map(t => taskRow(t, cls)).join('')}</section>`;
 }
 
 function dayGroup(cls, label, items, dateKey){
   const rows = items.length
     ? items.map(t => taskRow(t, cls, dateKey)).join('')
-    : `<div class="empty" style="padding:4px 2px;">nothing scheduled</div>`;
-  return `<section class="group ${cls}"><h2>${label}</h2>${rows}</section>`;
+    : `<div class="empty day-empty" style="padding:4px 2px;">nothing scheduled</div>`;
+  return `<section class="group ${cls}" data-date="${dateKey}"><h2>${label}</h2>${rows}</section>`;
 }
 
 function escapeHtml(s){
@@ -858,12 +875,13 @@ async function toggleTask(file, lineIndex){
   const t = tasksCache.find(x => x.file === file && x.lineIndex === lineIndex && !x.pending);
   if (!t) return;
   const key = file + '::' + lineIndex;
+  const op = ++pendingOpId;
   const prevState = t.state;
 
   // Update the screen right away — the save to GitHub takes a second or
   // two, and there's no reason to make you watch it.
   t.state = 'DONE';
-  pendingDone.add(key);
+  pendingDone.set(key, {op});
   renderAgendaIfVisible();
 
   writeStarted('saving…');
@@ -871,7 +889,9 @@ async function toggleTask(file, lineIndex){
     await queueFileWrite(file, async () => {
       const tryToggle = async cached => {
         const lines = cached.content.split('\n');
-        lines[lineIndex] = lines[lineIndex].replace(/^(\*+\s+)(TODO|NEXT|WAITING)\b/, '$1DONE');
+        const li = locateTaskLine(lines, lineIndex, t.title, /^(TODO|NEXT|WAITING)$/);
+        if (li < 0) throw new Error('That file changed elsewhere — refresh and try again.');
+        lines[li] = lines[li].replace(/^(\*+\s+)(TODO|NEXT|WAITING)\b/, '$1DONE');
         const newContent = lines.join('\n');
         const res = await ghPutFile(file, newContent, cached.sha, `Mark done: ${t.title}`);
         fileCache[file] = {content: newContent, sha: res.content.sha};
@@ -881,13 +901,9 @@ async function toggleTask(file, lineIndex){
         await tryToggle(fileCache[file]);
       }catch(e){
         if (e.status !== 409) throw e;
-        // Changed elsewhere since we last looked. Re-read it, and only go
-        // ahead if this same task is still on the same line.
+        // Changed elsewhere since we last looked — re-read it and find the task again.
         const fresh = await ghGetFile(file);
         fileCache[file] = fresh;
-        if (!(fresh.content.split('\n')[lineIndex] || '').includes(t.title)){
-          throw new Error('That file changed elsewhere — refresh and try again.');
-        }
         await tryToggle(fresh);
       }
     });
@@ -897,7 +913,7 @@ async function toggleTask(file, lineIndex){
     writeFinished(e);
     renderAgendaIfVisible();
   }finally{
-    pendingDone.delete(key);
+    clearPendingOp(op);
   }
 }
 
@@ -909,106 +925,281 @@ async function toggleTask(file, lineIndex){
 // on the headline line itself, replacing any existing cookie (letter or
 // number). Since this only rewrites one line's text rather than inserting
 // new lines, the file's total line count never changes.
-function setOrderInContent(content, lineIndex, orderValue){
-  const lines = content.split('\n');
-  const line = lines[lineIndex];
+function withOrderCookie(line, orderValue){
   const m = line.match(/^(\*+\s+)((?:TODO|NEXT|WAITING|DONE|CANCELLED)\s+)?(?:\[#[A-Za-z0-9]+\]\s*)?(.*)$/);
-  if (!m) return content;
-  lines[lineIndex] = `${m[1]}${m[2] || ''}[#${orderValue}] ${m[3]}`;
-  return lines.join('\n');
+  return m ? `${m[1]}${m[2] || ''}[#${orderValue}] ${m[3]}` : line;
+}
+
+function dowOf(dateStr){
+  return ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][parseISODate(dateStr).getDay()];
+}
+
+// Points a planning/timestamp line at a new day, keeping everything else on
+// it (time of day, repeater, warning period) and fixing the weekday to match.
+// kind is 'SCHEDULED', 'DEADLINE', or 'EVENT' (a plain timestamp). Returns
+// null if the line doesn't hold that timestamp.
+function setDateOnLine(line, kind, newDate){
+  const re = kind === 'EVENT'
+    ? /<\d{4}-\d{2}-\d{2}(?: [A-Za-z]{3})?/
+    : new RegExp(kind + ':\\s*<\\d{4}-\\d{2}-\\d{2}(?: [A-Za-z]{3})?');
+  if (!re.test(line)) return null;
+  return line.replace(re, m => m.replace(/\d{4}-\d{2}-\d{2}(?: [A-Za-z]{3})?/, `${newDate} ${dowOf(newDate)}`));
+}
+
+// Line numbers go stale when another change adds or removes a line above a
+// task, so a save finds its task again by title instead of trusting the
+// number it was given. Returns -1 if it can't be found. If stateRe is given,
+// only a headline whose keyword matches it counts.
+function locateTaskLine(lines, lineIndex, title, stateRe){
+  if (!title) return lineIndex;
+  const isIt = i => {
+    const m = (lines[i] || '').match(HEADLINE_RE);
+    return !!m && m[4].trim() === title && (!stateRe || (!!m[2] && stateRe.test(m[2])));
+  };
+  if (isIt(lineIndex)) return lineIndex;
+  let best = -1;
+  for (let i = 0; i < lines.length; i++){
+    if (isIt(i) && (best < 0 || Math.abs(i - lineIndex) < Math.abs(best - lineIndex))) best = i;
+  }
+  return best;
+}
+
+// What dropping this row onto a different day would do to its file.
+function dragPlanFor(t, section){
+  if (!t) return {canMove: false, why: 'Nothing to move here'};
+  if (t.scheduledRepeat || t.deadlineRepeat){
+    return {canMove: false, why: "Repeating items can't move to another day — that would change every occurrence"};
+  }
+  if (t.type === 'event') return {canMove: true, kind: 'EVENT'};
+  const day = section.dataset.date, kind = section.dataset.kind;
+  if (day){
+    if (t.scheduled === day) return {canMove: true, kind: 'SCHEDULED'};
+    if (t.deadline === day) return {canMove: true, kind: 'DEADLINE'};
+    return {canMove: false, why: "This one can't be moved from here"};
+  }
+  if (kind === 'overdue') return {canMove: true, kind: t.deadline ? 'DEADLINE' : 'SCHEDULED'};
+  if (kind === 'unscheduled') return {canMove: true, kind: 'ADD'};
+  return {canMove: false, why: "This one can't be moved from here"};
 }
 
 // orderedTasks: [{file, lineIndex}, ...] in their final drag order.
 // Tasks are grouped by file and, within a file, processed bottom-to-top so
 // that inserting drawer lines for one task never shifts the line numbers
 // of tasks still waiting to be processed above it.
-async function persistTaskOrder(orderedTasks){
+// A save that adds a line (scheduling an unscheduled task) moves every
+// line below it down by one, so anything still keyed by line number in that
+// file has to move with it.
+function reparseFileAfterInsert(file, content, insertedAt){
+  const prefix = file + '::';
+  const shift = L => L + insertedAt.filter(h => h < L).length;
+  [pendingDone, pendingOrder, pendingDate].forEach(store => {
+    const mine = Array.from(store).filter(([k]) => k.startsWith(prefix));
+    mine.forEach(([k]) => store.delete(k));
+    mine.forEach(([k, v]) => store.set(prefix + shift(Number(k.slice(prefix.length))), v));
+  });
+  const keep = tasksCache.filter(t => t.file === file && t.pending);
+  tasksCache = tasksCache.filter(t => t.file !== file).concat(parseOrgFile(file, content), keep);
+  applyPendingOverlays(tasksCache.filter(t => t.file === file && !t.pending));
+}
+
+// orderedTasks: [{file, lineIndex}] in the final order of one section.
+// moves: [{file, lineIndex, kind, newDate}] — items dropped onto a different
+// day, whose date changes in the same save as their position.
+// Resolves true if everything saved.
+async function persistTaskOrder(orderedTasks, moves = []){
+  const op = ++pendingOpId;
   const byFile = {};
   const keys = [];
+  const moveByKey = {};
+  moves.forEach(m => { moveByKey[m.file + '::' + m.lineIndex] = m; });
   orderedTasks.forEach((o, idx) => {
     const key = o.file + '::' + o.lineIndex;
     keys.push(key);
-    pendingOrder[key] = idx;
+    pendingOrder.set(key, {op, value: idx});
     const t = tasksCache.find(x => x.file === o.file && x.lineIndex === o.lineIndex && !x.pending);
     if (t) t.order = idx;                      // the screen already shows this; keep our data in step with it
-    (byFile[o.file] = byFile[o.file] || []).push({lineIndex: o.lineIndex, order: idx});
+    const move = moveByKey[key] || null;
+    if (move && t){
+      const field = move.kind === 'DEADLINE' ? 'deadline' : 'scheduled';
+      t[field] = move.newDate;                 // show the new day straight away
+      pendingDate.set(key, {op, field, value: move.newDate});
+    }
+    (byFile[o.file] = byFile[o.file] || []).push({lineIndex: o.lineIndex, order: idx, title: t ? t.title : '', move});
   });
+  const inserted = {};                         // file -> {content, at: [line numbers lines were added after]}
+  const clearOwnKeys = () => clearPendingOp(op);
 
-  writeStarted('saving order…');
+  writeStarted(moves.length ? 'moving…' : 'saving order…');
   try{
     await Promise.all(Object.keys(byFile).map(file => queueFileWrite(file, async () => {
-      const apply = content => byFile[file].reduce((c, item) => setOrderInContent(c, item.lineIndex, item.order), content);
+      const apply = content => {
+        const lines = content.split('\n');
+        const items = byFile[file].map(it => ({...it, idx: locateTaskLine(lines, it.lineIndex, it.title)}));
+        if (items.some(it => it.idx < 0)) throw new Error('That file changed elsewhere — refresh and try again.');
+        // First the edits that rewrite a line in place, so line numbers hold still...
+        items.forEach(it => {
+          lines[it.idx] = withOrderCookie(lines[it.idx], it.order);
+          if (it.move && it.move.kind !== 'ADD'){
+            const updated = setDateOnLine(lines[it.idx + 1] || '', it.move.kind, it.move.newDate);
+            if (updated === null) throw new Error('That file changed elsewhere — refresh and try again.');
+            lines[it.idx + 1] = updated;
+          }
+        });
+        // ...then new planning lines, bottom to top so one insertion can't shift another's position.
+        const adds = items.filter(it => it.move && it.move.kind === 'ADD').sort((a, b) => b.idx - a.idx);
+        adds.forEach(it => lines.splice(it.idx + 1, 0, `SCHEDULED: <${it.move.newDate} ${dowOf(it.move.newDate)}>`));
+        return {content: lines.join('\n'), at: adds.map(a => a.idx)};
+      };
+      const write = async (base, message) => {
+        const out = apply(base.content);
+        const res = await ghPutFile(file, out.content, base.sha, message);
+        fileCache[file] = {content: out.content, sha: res.content.sha};
+        if (out.at.length) inserted[file] = {content: out.content, at: out.at};
+      };
+      const message = moves.length ? 'Move task to another day' : 'Update task order';
       if (!fileCache[file]) fileCache[file] = await ghGetFile(file);
       try{
-        const updated = apply(fileCache[file].content);
-        const res = await ghPutFile(file, updated, fileCache[file].sha, 'Update task order');
-        fileCache[file] = {content: updated, sha: res.content.sha};
+        await write(fileCache[file], message);
       }catch(e){
         if (e.status !== 409) throw e;
-        const fresh = await ghGetFile(file);           // changed elsewhere — retry once on the fresh copy
-        const updated = apply(fresh.content);
-        const res = await ghPutFile(file, updated, fresh.sha, 'Update task order');
-        fileCache[file] = {content: updated, sha: res.content.sha};
+        await write(await ghGetFile(file), message);   // changed elsewhere — retry once on the fresh copy
       }
     })));
     writeFinished(null);
   }catch(e){
     writeFinished(e);
-    keys.forEach(k => delete pendingOrder[k]);
+    clearOwnKeys();
     refreshAgenda();                               // the save failed — resync the screen with what's really saved
-    return;
+    return false;
   }
-  keys.forEach(k => delete pendingOrder[k]);
+  clearOwnKeys();
+  const files = Object.keys(inserted);
+  files.forEach(f => reparseFileAfterInsert(f, inserted[f].content, inserted[f].at));
+  if (files.length) renderAgendaIfVisible();
+  return true;
 }
 
 let dragState = null;
 
 function initAgendaDragHandlers(){
   const main = document.getElementById('main');
+  let lastY = 0, rafId = 0;
+
+  const sections = () => Array.from(main.querySelectorAll('.group'));
+  const allowed = sec => sec === dragState.home || (dragState.plan.canMove && !!sec.dataset.date);
+  const distance = (sec, y) => { const r = sec.getBoundingClientRect(); return y < r.top ? r.top - y : (y > r.bottom ? y - r.bottom : 0); };
+
+  const hint = msg => { if (!dragState.hinted){ dragState.hinted = true; setStatus('err', msg); } };
+
+  // A "nothing scheduled" note should disappear while a row sits in that day, and come back when it leaves.
+  const syncEmpty = sec => {
+    if (!sec) return;
+    const note = sec.querySelector(':scope > .day-empty');
+    if (note) note.style.display = sec.querySelector(':scope > .task') ? 'none' : '';
+  };
+
+  function updateDrag(y){
+    const {row, home, plan} = dragState;
+    const all = sections();
+    const inside = all.find(sec => distance(sec, y) === 0);
+    let sec;
+    if (inside && allowed(inside)){
+      sec = inside;
+    } else if (inside){
+      sec = home;                                    // over somewhere it can't go — snap back home
+      hint(plan.canMove ? 'Items can only be moved onto a day' : plan.why);
+    } else {
+      sec = all.filter(allowed).sort((a, b) => distance(a, y) - distance(b, y))[0] || home;   // in a gap — nearest valid day
+    }
+    const prev = dragState.current;
+    dragState.current = sec;
+    if (prev && prev !== sec) prev.classList.remove('drop-target');
+    sec.classList.toggle('drop-target', sec !== home);
+
+    const siblings = Array.from(sec.querySelectorAll(':scope > .task')).filter(r => r !== row);
+    let target = null;
+    for (const sib of siblings){
+      const rect = sib.getBoundingClientRect();
+      if (y < rect.top + rect.height / 2){ target = sib; break; }
+    }
+    if (target) sec.insertBefore(row, target); else sec.appendChild(row);
+    syncEmpty(prev); syncEmpty(sec);
+  }
+
+  // Keeps scrolling while you hold a row near the top or bottom edge, so a
+  // day that's off-screen can still be reached.
+  function loop(){
+    if (!dragState) return;
+    const r = main.getBoundingClientRect();
+    const edge = 70;
+    let v = 0;
+    if (lastY < r.top + edge) v = -Math.min(24, Math.ceil((r.top + edge - lastY) / 3));
+    else if (lastY > r.bottom - edge) v = Math.min(24, Math.ceil((lastY - (r.bottom - edge)) / 3));
+    if (v){ main.scrollTop += v; try{ updateDrag(lastY); }catch(err){ console.error(err); } }
+    rafId = requestAnimationFrame(loop);
+  }
+
+  const onMove = e => {
+    if (!dragState) return;
+    if (e.pointerType === 'mouse' && e.buttons === 0){ finishDrag(); return; }   // button let go outside the window
+    e.preventDefault();
+    lastY = e.clientY;
+    try{
+      updateDrag(lastY);
+    }catch(err){
+      console.error('drag error:', err);
+      setStatus('err', 'drag error: ' + err.message);
+    }
+  };
+  const onUp = () => finishDrag();
 
   main.addEventListener('pointerdown', e => {
+    if (dragState) return;
     const handle = e.target.closest('.drag-handle');
     if (!handle) return;
     const row = handle.closest('.task');
-    const section = row && row.closest('.group');
-    if (!row || !section) return;
+    const home = row && row.closest('.group');
+    if (!row || !home) return;
     e.preventDefault();
-    dragState = {row, section};
+    const task = tasksCache.find(x => x.file === row.dataset.file && x.lineIndex === parseInt(row.dataset.line, 10) && !x.pending);
+    dragState = {row, home, current: home, task, plan: dragPlanFor(task, home), hinted: false};
     row.classList.add('dragging');
+    lastY = e.clientY;
+    window.addEventListener('pointermove', onMove, {passive: false});
+    window.addEventListener('pointerup', onUp);
+    window.addEventListener('pointercancel', onUp);
+    rafId = requestAnimationFrame(loop);
   }, {passive: false});
 
-  main.addEventListener('pointermove', e => {
+  function finishDrag(){
     if (!dragState) return;
-    e.preventDefault();
-    try{
-      const {row, section} = dragState;
-      const siblings = Array.from(section.querySelectorAll(':scope > .task')).filter(r => r !== row);
-      let target = null;
-      for (const sib of siblings){
-        const rect = sib.getBoundingClientRect();
-        if (e.clientY < rect.top + rect.height / 2){ target = sib; break; }
-      }
-      if (target) section.insertBefore(row, target);
-      else section.appendChild(row);
-    }catch(err){
-      console.error('drag reorder error:', err);
-      setStatus('err', 'drag error: ' + err.message);
-    }
-  }, {passive: false});
-
-  const finishDrag = () => {
-    if (!dragState) return;
-    const {row, section} = dragState;
+    const {row, home, task, plan} = dragState;
+    window.removeEventListener('pointermove', onMove);
+    window.removeEventListener('pointerup', onUp);
+    window.removeEventListener('pointercancel', onUp);
+    cancelAnimationFrame(rafId);
     row.classList.remove('dragging');
-    const orderedTasks = Array.from(section.querySelectorAll(':scope > .task'))
+    main.querySelectorAll('.group.drop-target').forEach(sec => sec.classList.remove('drop-target'));
+
+    const dest = row.closest('.group') || home;
+    const orderedTasks = Array.from(dest.querySelectorAll(':scope > .task'))
       .filter(r => r.dataset.file)            // skip "saving…" placeholders — they have no line number yet
       .map(r => ({file: r.dataset.file, lineIndex: parseInt(r.dataset.line, 10)}));
     dragState = null;
-    persistTaskOrder(orderedTasks);
-    if (agendaRenderDeferred){ agendaRenderDeferred = false; renderAgendaIfVisible(); }
-  };
-  main.addEventListener('pointerup', finishDrag);
-  main.addEventListener('pointercancel', finishDrag);
+
+    if (dest !== home && task && plan.canMove && dest.dataset.date){
+      const move = {file: task.file, lineIndex: task.lineIndex, kind: plan.kind, newDate: dest.dataset.date};
+      const heading = dest.querySelector('h2');
+      const label = heading ? heading.textContent : dest.dataset.date;
+      persistTaskOrder(orderedTasks, [move]).then(ok => {
+        if (ok && pendingWrites === 0) setStatus('ok', `${plan.kind === 'ADD' ? 'scheduled for' : 'moved to'} ${label}${plan.kind === 'DEADLINE' ? ' (deadline)' : ''}`);
+      });
+      renderAgendaIfVisible();                 // it now belongs to a different day — redraw with the new dates
+    } else {
+      persistTaskOrder(orderedTasks);
+      if (agendaRenderDeferred){ agendaRenderDeferred = false; renderAgendaIfVisible(); }
+    }
+  }
 }
 
 /* ---------- files tab ---------- */
