@@ -265,7 +265,7 @@ SCHEDULED: <2026-12-09 Wed>
 SCHEDULED: <2026-12-04 Fri>
 *** DONE Talk to Morgan about Resilience
 SCHEDULED: <2026-12-04 Fri>
-*** TODO Finalise the 5rs
+*** DONE Finalise the 5rs
 SCHEDULED: <2026-12-08 Tue>
 *** DONE Fix the turtle tokens
 SCHEDULED: <2026-12-07 Mon>
