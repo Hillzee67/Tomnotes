@@ -269,7 +269,7 @@ SCHEDULED: <2026-12-04 Fri>
 SCHEDULED: <2026-12-08 Tue>
 *** DONE Fix the turtle tokens
 SCHEDULED: <2026-12-07 Mon>
-*** TODO edit Listening on the literacy plans and add to Teams
+*** DONE edit Listening on the literacy plans and add to Teams
 SCHEDULED: <2026-12-08 Tue>
 *** DONE Staff meeting
 <2026-12-08 Tue 15:15>
