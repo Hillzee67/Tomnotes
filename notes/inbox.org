@@ -281,3 +281,5 @@ SCHEDULED: <2026-12-09 Wed>
 SCHEDULED: <2026-12-08 Tue>
 *** TODO Send out a poll for staff meeting things
 SCHEDULED: <2026-12-09 Wed>
+*** TODO What data can we collect on the five r's
+SCHEDULED: <2026-12-09 Wed>
