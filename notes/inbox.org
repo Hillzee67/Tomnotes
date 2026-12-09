@@ -287,5 +287,5 @@ SCHEDULED: <2026-12-09 Wed>
 SCHEDULED: <2026-12-10 Thu>
 *** TODO Bring Teabags to school
 SCHEDULED: <2026-12-10 Thu>
-*** TODO Check with now about those reports
+*** TODO Check with Mel about those reports
 SCHEDULED: <2026-12-09 Wed>
