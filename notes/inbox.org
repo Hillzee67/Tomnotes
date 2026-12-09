@@ -258,7 +258,7 @@ SCHEDULED: <2026-12-04 Fri>
 *** DONE [#2] Read reports Rm 9
 SCHEDULED: <2026-12-09 Wed>
 *** DONE Read reports Rm 6
-*** TODO Read Reports Rm 7
+*** DONE Read Reports Rm 7
 *** TODO Read Reports Rm 5
 *** TODO Read Reports Rm 10
 *** DONE Talk to Fletcher about the tokens
