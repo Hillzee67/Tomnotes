@@ -9,7 +9,7 @@
 <2026-10-14 Wed 13:20 +7d>
 *** [#0] Duty - Thurs 2nd Lunch New Area
 <2026-10-15 Thu 13:47 +7d>
-*** Duty - Fri Recess Kindy
+*** [#0] Duty - Fri Recess Kindy
 <2026-10-16 Fri 11:10 +14d>
 *** Shop for a hair cutter
 <2026-09-18 Fri 10:30>
