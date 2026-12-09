@@ -208,7 +208,7 @@ SCHEDULED: <2026-11-12 Thu>
 SCHEDULED: <2026-11-12 Thu>
 *** DONE Finalise the classes
 SCHEDULED: <2026-11-23 Mon>
-*** TODO Continue to build the data combiner
+*** TODO [#1] Continue to build the data combiner
 SCHEDULED: <2026-12-10 Thu>
 *** DONE SIM on RTP
 SCHEDULED: <2026-11-23 Mon>
@@ -277,15 +277,15 @@ SCHEDULED: <2026-12-08 Tue>
 SCHEDULED: <2026-12-08 Tue>
 *** TODO [#3] Build a 5 R's student response form
 SCHEDULED: <2026-12-09 Wed>
-*** TODO [#4] Build a parent guide for the 5 R's
-SCHEDULED: <2026-12-09 Wed>
+*** TODO [#2] Build a parent guide for the 5 R's
+SCHEDULED: <2026-12-10 Thu>
 *** DONE [#6] Send out a poll for staff meeting things
 SCHEDULED: <2026-12-09 Wed>
 *** TODO [#7] What data can we collect on the five r's
 SCHEDULED: <2026-12-09 Wed>
-*** TODO Collect the token data from class dojo
+*** TODO [#3] Collect the token data from class dojo
 SCHEDULED: <2026-12-10 Thu>
-*** TODO Bring Teabags to school
+*** TODO [#4] Bring Teabags to school
 SCHEDULED: <2026-12-10 Thu>
 *** DONE Check with Mel about those reports
 SCHEDULED: <2026-12-09 Wed>
