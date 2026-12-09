@@ -279,7 +279,7 @@ SCHEDULED: <2026-12-08 Tue>
 SCHEDULED: <2026-12-09 Wed>
 *** TODO [#4] Build a parent guide for the 5 R's
 SCHEDULED: <2026-12-09 Wed>
-*** TODO [#6] Send out a poll for staff meeting things
+*** DONE [#6] Send out a poll for staff meeting things
 SCHEDULED: <2026-12-09 Wed>
 *** TODO [#7] What data can we collect on the five r's
 SCHEDULED: <2026-12-09 Wed>
