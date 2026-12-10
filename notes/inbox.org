@@ -291,7 +291,7 @@ SCHEDULED: <2026-12-10 Thu>
 SCHEDULED: <2026-12-09 Wed>
 *** TODO Work on the Paul Swan Tracker
 SCHEDULED: <2026-12-10 Thu>
-*** TODO Charge the PA
+*** DONE Charge the PA
 SCHEDULED: <2026-12-10 Thu>
 *** TODO Unplug the PA from charging
 SCHEDULED: <2026-12-11 Fri>
