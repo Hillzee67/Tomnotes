@@ -208,7 +208,7 @@ SCHEDULED: <2026-11-12 Thu>
 SCHEDULED: <2026-11-12 Thu>
 *** DONE Finalise the classes
 SCHEDULED: <2026-11-23 Mon>
-*** TODO [#6] Continue to build the data combiner
+*** TODO [#7] Continue to build the data combiner
 SCHEDULED: <2026-12-11 Fri>
 *** DONE SIM on RTP
 SCHEDULED: <2026-11-23 Mon>
@@ -243,7 +243,7 @@ SCHEDULED: <2026-12-01 Tue>
 SCHEDULED: <2026-12-01 Tue>
 *** DONE Order Word Origins manual for 2027
 SCHEDULED: <2026-12-01 Tue>
-*** TODO [#7] Speak with the Tech guy about visitors and printing eg Tom M
+*** TODO [#8] Speak with the Tech guy about visitors and printing eg Tom M
 SCHEDULED: <2026-12-11 Fri>
 *** DONE Talk to Ben and Olivia about emailing JoB
 SCHEDULED: <2026-12-04 Fri>
@@ -289,9 +289,9 @@ SCHEDULED: <2026-12-11 Fri>
 SCHEDULED: <2026-12-10 Thu>
 *** DONE Check with Mel about those reports
 SCHEDULED: <2026-12-09 Wed>
-*** TODO Work on the Paul Swan Tracker
-SCHEDULED: <2026-12-10 Thu>
+*** TODO [#6] Work on the Paul Swan Tracker
+SCHEDULED: <2026-12-11 Fri>
 *** DONE Charge the PA
 SCHEDULED: <2026-12-10 Thu>
-*** TODO [#8] Unplug the PA from charging
+*** TODO [#9] Unplug the PA from charging
 SCHEDULED: <2026-12-11 Fri>
