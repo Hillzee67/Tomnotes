@@ -214,7 +214,7 @@ SCHEDULED: <2026-12-11 Fri>
 SCHEDULED: <2026-11-23 Mon>
 *** TODO Sign up for opt-in Naplan
 SCHEDULED: <2027-03-23 Tue>
-*** TODO [#3] Work through the connection between reading assessment **
+*** TODO [#2] Work through the connection between reading assessment **
 SCHEDULED: <2026-12-11 Fri>
 - Is this data we could look at during the staff meeting?
 *** DONE Teacher rego renewal get Andrew to sign
