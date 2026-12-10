@@ -51,7 +51,7 @@ SCHEDULED: <2026-09-25 Fri>
 *** DONE Timetables - Make the changes to the timetable for next term.
 SCHEDULED: <2026-09-25 Fri>
 ** Operational Plans
-*** TODO [#3] Op Plans - Get these finalised
+*** DONE [#3] Op Plans - Get these finalised
 SCHEDULED: <2026-12-10 Thu>
 ** Karoke
 *** DONE Karoke - find out what has been done.
