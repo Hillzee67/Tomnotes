@@ -208,7 +208,7 @@ SCHEDULED: <2026-11-12 Thu>
 SCHEDULED: <2026-11-12 Thu>
 *** DONE Finalise the classes
 SCHEDULED: <2026-11-23 Mon>
-*** TODO [#3] Continue to build the data combiner
+*** TODO [#4] Continue to build the data combiner
 SCHEDULED: <2026-12-11 Fri>
 *** DONE SIM on RTP
 SCHEDULED: <2026-11-23 Mon>
@@ -243,7 +243,7 @@ SCHEDULED: <2026-12-01 Tue>
 SCHEDULED: <2026-12-01 Tue>
 *** DONE Order Word Origins manual for 2027
 SCHEDULED: <2026-12-01 Tue>
-*** TODO [#4] Speak with the Tech guy about visitors and printing eg Tom M
+*** TODO [#5] Speak with the Tech guy about visitors and printing eg Tom M
 SCHEDULED: <2026-12-11 Fri>
 *** DONE Talk to Ben and Olivia about emailing JoB
 SCHEDULED: <2026-12-04 Fri>
@@ -275,13 +275,13 @@ SCHEDULED: <2026-12-08 Tue>
 <2026-12-08 Tue 15:15>
 *** DONE Email links ready for the staff meeting
 SCHEDULED: <2026-12-08 Tue>
-*** TODO [#4] Build a 5 R's student response form
-SCHEDULED: <2026-12-10 Thu>
+*** TODO [#2] Build a 5 R's student response form
+SCHEDULED: <2026-12-11 Fri>
 *** TODO [#5] Build a parent guide for the 5 R's
 SCHEDULED: <2026-12-10 Thu>
 *** DONE [#6] Send out a poll for staff meeting things
 SCHEDULED: <2026-12-09 Wed>
-*** TODO [#2] What data can we collect on the five r's
+*** TODO [#3] What data can we collect on the five r's
 SCHEDULED: <2026-12-11 Fri>
 *** TODO [#6] Collect the token data from class dojo
 SCHEDULED: <2026-12-10 Thu>
@@ -293,5 +293,5 @@ SCHEDULED: <2026-12-09 Wed>
 SCHEDULED: <2026-12-10 Thu>
 *** DONE Charge the PA
 SCHEDULED: <2026-12-10 Thu>
-*** TODO [#5] Unplug the PA from charging
+*** TODO [#6] Unplug the PA from charging
 SCHEDULED: <2026-12-11 Fri>
