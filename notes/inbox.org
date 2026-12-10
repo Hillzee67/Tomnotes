@@ -208,13 +208,13 @@ SCHEDULED: <2026-11-12 Thu>
 SCHEDULED: <2026-11-12 Thu>
 *** DONE Finalise the classes
 SCHEDULED: <2026-11-23 Mon>
-*** TODO [#7] Continue to build the data combiner
+*** TODO [#8] Continue to build the data combiner
 SCHEDULED: <2026-12-11 Fri>
 *** DONE SIM on RTP
 SCHEDULED: <2026-11-23 Mon>
 *** TODO Sign up for opt-in Naplan
 SCHEDULED: <2027-03-23 Tue>
-*** TODO [#2] Work through the connection between reading assessment **
+*** TODO [#3] Work through the connection between reading assessment **
 SCHEDULED: <2026-12-11 Fri>
 - Is this data we could look at during the staff meeting?
 *** DONE Teacher rego renewal get Andrew to sign
@@ -243,7 +243,7 @@ SCHEDULED: <2026-12-01 Tue>
 SCHEDULED: <2026-12-01 Tue>
 *** DONE Order Word Origins manual for 2027
 SCHEDULED: <2026-12-01 Tue>
-*** TODO [#8] Speak with the Tech guy about visitors and printing eg Tom M
+*** TODO [#9] Speak with the Tech guy about visitors and printing eg Tom M
 SCHEDULED: <2026-12-11 Fri>
 *** DONE Talk to Ben and Olivia about emailing JoB
 SCHEDULED: <2026-12-04 Fri>
@@ -275,23 +275,23 @@ SCHEDULED: <2026-12-08 Tue>
 <2026-12-08 Tue 15:15>
 *** DONE Email links ready for the staff meeting
 SCHEDULED: <2026-12-08 Tue>
-*** TODO [#3] Build a 5 R's student response form
+*** TODO [#4] Build a 5 R's student response form
 SCHEDULED: <2026-12-11 Fri>
-*** TODO [#5] Build a parent guide for the 5 R's
+*** TODO [#6] Build a parent guide for the 5 R's
 SCHEDULED: <2026-12-11 Fri>
 *** DONE [#6] Send out a poll for staff meeting things
 SCHEDULED: <2026-12-09 Wed>
-*** TODO [#4] What data can we collect on the five r's
+*** TODO [#5] What data can we collect on the five r's
 SCHEDULED: <2026-12-11 Fri>
-*** TODO [#1] Collect the token data from class dojo
+*** TODO [#2] Collect the token data from class dojo
 SCHEDULED: <2026-12-11 Fri>
 *** DONE [#7] Bring Teabags to school
 SCHEDULED: <2026-12-10 Thu>
 *** DONE Check with Mel about those reports
 SCHEDULED: <2026-12-09 Wed>
-*** TODO [#6] Work on the Paul Swan Tracker
+*** TODO [#7] Work on the Paul Swan Tracker
 SCHEDULED: <2026-12-11 Fri>
 *** DONE Charge the PA
 SCHEDULED: <2026-12-10 Thu>
-*** TODO [#9] Unplug the PA from charging
+*** TODO [#1] Unplug the PA from charging
 SCHEDULED: <2026-12-11 Fri>
