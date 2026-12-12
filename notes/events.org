@@ -91,3 +91,5 @@
 <2026-12-08 Tue 15:15>
 *** Enrolment Tour
 <2026-12-08 Tue 08:30>
+*** Graduation
+<2026-12-14 Mon 17:30>
