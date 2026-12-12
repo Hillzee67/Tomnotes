@@ -293,9 +293,9 @@ SCHEDULED: <2026-12-09 Wed>
 SCHEDULED: <2026-12-11 Fri>
 *** DONE Charge the PA
 SCHEDULED: <2026-12-10 Thu>
-*** TODO [#1] Unplug the PA from charging
-SCHEDULED: <2026-12-11 Fri>
+*** TODO [#0] Unplug the PA from charging
+SCHEDULED: <2026-12-12 Sat>
 *** DONE Check dales report again
 SCHEDULED: <2026-12-11 Fri>
-*** TODO Get the recycle stuff from work
+*** TODO [#1] Get the recycle stuff from work
 SCHEDULED: <2026-12-12 Sat>
