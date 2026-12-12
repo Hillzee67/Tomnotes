@@ -281,8 +281,8 @@ SCHEDULED: <2026-12-15 Tue>
 SCHEDULED: <2026-12-15 Tue>
 *** DONE [#6] Send out a poll for staff meeting things
 SCHEDULED: <2026-12-09 Wed>
-*** TODO [#5] What data can we collect on the five r's
-SCHEDULED: <2026-12-11 Fri>
+*** TODO [#3] What data can we collect on the five r's
+SCHEDULED: <2026-12-15 Tue>
 *** TODO [#3] Collect the token data from class dojo
 SCHEDULED: <2026-12-12 Sat>
 *** DONE [#7] Bring Teabags to school
