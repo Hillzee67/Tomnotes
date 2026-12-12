@@ -1,7 +1,7 @@
 
 *** [#0] Duty - Mon 1st lunch Undercover Area
 <2026-10-12 Mon 13:20 +7d>
-*** Duty - Tues 2nd Lunch Undercover Area
+*** [#0] Duty - Tues 2nd Lunch Undercover Area
 <2026-10-13 Tue 13:47 +7d>
 *** [#0] Duty - Wed Morning Lib
 <2026-10-14 Wed 08:15 +7d>
