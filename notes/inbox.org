@@ -303,3 +303,5 @@ SCHEDULED: <2026-12-12 Sat>
 SCHEDULED: <2026-12-12 Sat>
 *** TODO Send home the reports
 SCHEDULED: <2026-12-16 Wed>
+*** TODO Get a Secret Santa gift
+SCHEDULED: <2026-12-12 Sat>
