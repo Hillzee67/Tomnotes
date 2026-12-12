@@ -277,8 +277,8 @@ SCHEDULED: <2026-12-08 Tue>
 SCHEDULED: <2026-12-08 Tue>
 *** TODO [#4] Build a 5 R's student response form
 SCHEDULED: <2026-12-11 Fri>
-*** TODO [#6] Build a parent guide for the 5 R's
-SCHEDULED: <2026-12-11 Fri>
+*** TODO [#1] Build a parent guide for the 5 R's
+SCHEDULED: <2026-12-15 Tue>
 *** DONE [#6] Send out a poll for staff meeting things
 SCHEDULED: <2026-12-09 Wed>
 *** TODO [#5] What data can we collect on the five r's
