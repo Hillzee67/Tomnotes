@@ -5,7 +5,7 @@
 <2026-10-13 Tue 13:47 +7d>
 *** [#0] Duty - Wed Morning Lib
 <2026-10-14 Wed 08:15 +7d>
-*** [#1] Duty - Wed 1st Lunch Nature Play
+*** [#2] Duty - Wed 1st Lunch Nature Play
 <2026-10-14 Wed 13:20 +7d>
 *** [#0] Duty - Thurs 2nd Lunch New Area
 <2026-10-15 Thu 13:47 +7d>
