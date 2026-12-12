@@ -243,7 +243,7 @@ SCHEDULED: <2026-12-01 Tue>
 SCHEDULED: <2026-12-01 Tue>
 *** DONE Order Word Origins manual for 2027
 SCHEDULED: <2026-12-01 Tue>
-*** TODO [#9] Speak with the Tech guy about visitors and printing eg Tom M
+*** DONE [#9] Speak with the Tech guy about visitors and printing eg Tom M
 SCHEDULED: <2026-12-11 Fri>
 *** DONE Talk to Ben and Olivia about emailing JoB
 SCHEDULED: <2026-12-04 Fri>
