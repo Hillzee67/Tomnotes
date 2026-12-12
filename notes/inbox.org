@@ -301,3 +301,5 @@ SCHEDULED: <2026-12-11 Fri>
 SCHEDULED: <2026-12-12 Sat>
 *** TODO [#2] Build the shelves for the stairs cupboard
 SCHEDULED: <2026-12-12 Sat>
+*** TODO Send home the reports
+SCHEDULED: <2026-12-16 Wed>
