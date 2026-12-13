@@ -214,8 +214,8 @@ SCHEDULED: <2026-12-15 Tue>
 SCHEDULED: <2026-11-23 Mon>
 *** TODO Sign up for opt-in Naplan
 SCHEDULED: <2027-03-23 Tue>
-*** TODO [#7] Work through the connection between reading assessment **
-SCHEDULED: <2026-12-14 Mon>
+*** TODO [#1] Work through the connection between reading assessment **
+SCHEDULED: <2026-12-16 Wed>
 - Is this data we could look at during the staff meeting?
 *** DONE Teacher rego renewal get Andrew to sign
 SCHEDULED: <2026-11-27 Fri>
@@ -289,7 +289,7 @@ SCHEDULED: <2026-12-14 Mon>
 SCHEDULED: <2026-12-10 Thu>
 *** DONE Check with Mel about those reports
 SCHEDULED: <2026-12-09 Wed>
-*** TODO [#1] Work on the Paul Swan Tracker
+*** TODO [#2] Work on the Paul Swan Tracker
 SCHEDULED: <2026-12-16 Wed>
 *** DONE Charge the PA
 SCHEDULED: <2026-12-10 Thu>
@@ -297,11 +297,11 @@ SCHEDULED: <2026-12-10 Thu>
 SCHEDULED: <2026-12-14 Mon>
 *** DONE Check dales report again
 SCHEDULED: <2026-12-11 Fri>
-*** TODO [#2] Get the recycle stuff from work
+*** TODO [#3] Get the recycle stuff from work
 SCHEDULED: <2026-12-16 Wed>
 *** DONE [#2] Build the shelves for the stairs cupboard
 SCHEDULED: <2026-12-12 Sat>
-*** TODO [#4] Send home the reports
+*** TODO [#5] Send home the reports
 SCHEDULED: <2026-12-16 Wed>
 *** TODO [#3] Get a Secret Santa gift
 SCHEDULED: <2026-12-15 Tue>
