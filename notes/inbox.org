@@ -208,13 +208,13 @@ SCHEDULED: <2026-11-12 Thu>
 SCHEDULED: <2026-11-12 Thu>
 *** DONE Finalise the classes
 SCHEDULED: <2026-11-23 Mon>
-*** TODO [#2] Continue to build the data combiner
+*** TODO [#3] Continue to build the data combiner
 SCHEDULED: <2026-12-14 Mon>
 *** DONE SIM on RTP
 SCHEDULED: <2026-11-23 Mon>
 *** TODO Sign up for opt-in Naplan
 SCHEDULED: <2027-03-23 Tue>
-*** TODO [#3] Work through the connection between reading assessment **
+*** TODO [#4] Work through the connection between reading assessment **
 SCHEDULED: <2026-12-14 Mon>
 - Is this data we could look at during the staff meeting?
 *** DONE Teacher rego renewal get Andrew to sign
@@ -309,5 +309,5 @@ SCHEDULED: <2026-12-12 Sat>
 SCHEDULED: <2026-12-13 Sun>
 *** TODO Mowing
 SCHEDULED: <2026-12-13 Sun>
-*** TODO Meal prep
-SCHEDULED: <2026-12-13 Sun>
+*** TODO [#1] Meal prep
+SCHEDULED: <2026-12-14 Mon>
