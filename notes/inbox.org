@@ -293,7 +293,7 @@ SCHEDULED: <2026-12-09 Wed>
 SCHEDULED: <2026-12-16 Wed>
 *** DONE Charge the PA
 SCHEDULED: <2026-12-10 Thu>
-*** TODO [#2] Unplug the PA from charging
+*** DONE [#2] Unplug the PA from charging
 SCHEDULED: <2026-12-14 Mon>
 *** DONE Check dales report again
 SCHEDULED: <2026-12-11 Fri>
