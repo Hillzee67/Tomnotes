@@ -309,7 +309,7 @@ SCHEDULED: <2026-12-15 Tue>
 SCHEDULED: <2026-12-13 Sun>
 *** TODO [#3] Mowing
 SCHEDULED: <2026-12-15 Tue>
-*** TODO [#4] Meal prep
+*** DONE [#4] Meal prep
 SCHEDULED: <2026-12-15 Tue>
 *** TODO [#2] 5 R's process over update
 SCHEDULED: <2026-12-15 Tue>
