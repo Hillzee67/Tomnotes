@@ -313,7 +313,7 @@ SCHEDULED: <2026-12-15 Tue>
 SCHEDULED: <2026-12-15 Tue>
 *** TODO 5 R's process over update
 SCHEDULED: <2026-12-14 Mon>
-*** TODO Email Katie Kerr
+*** DONE Email Katie Kerr
 SCHEDULED: <2026-12-14 Mon>
 *** TODO Hang the portraits if it's not already done
 SCHEDULED: <2026-12-14 Mon>
