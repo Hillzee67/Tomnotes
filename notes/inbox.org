@@ -283,7 +283,7 @@ SCHEDULED: <2026-12-15 Tue>
 SCHEDULED: <2026-12-09 Wed>
 *** TODO [#6] What data can we collect on the five r's
 SCHEDULED: <2026-12-15 Tue>
-*** TODO [#1] Collect the token data from class dojo
+*** DONE [#1] Collect the token data from class dojo
 SCHEDULED: <2026-12-15 Tue>
 *** DONE [#7] Bring Teabags to school
 SCHEDULED: <2026-12-10 Thu>
