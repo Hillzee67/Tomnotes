@@ -301,17 +301,17 @@ SCHEDULED: <2026-12-11 Fri>
 SCHEDULED: <2026-12-17 Thu>
 *** DONE [#2] Build the shelves for the stairs cupboard
 SCHEDULED: <2026-12-12 Sat>
-*** TODO [#3] Send home the reports
+*** TODO [#4] Send home the reports
 SCHEDULED: <2026-12-16 Wed>
-*** TODO [#4] Get a Secret Santa gift
+*** TODO [#5] Get a Secret Santa gift
 SCHEDULED: <2026-12-16 Wed>
 *** DONE Ironing
 SCHEDULED: <2026-12-13 Sun>
-*** TODO [#5] Mowing
+*** TODO [#6] Mowing
 SCHEDULED: <2026-12-16 Wed>
 *** DONE [#4] Meal prep
 SCHEDULED: <2026-12-15 Tue>
-*** TODO [#1] 5 R's process over update
+*** TODO [#2] 5 R's process over update
 SCHEDULED: <2026-12-16 Wed>
 *** DONE Email Katie Kerr
 SCHEDULED: <2026-12-14 Mon>
@@ -321,5 +321,5 @@ SCHEDULED: <2026-12-14 Mon>
 SCHEDULED: <2026-12-15 Tue>
 *** DONE Test the report sending with Kerrie
 SCHEDULED: <2026-12-15 Tue>
-*** TODO [#6] Pay Greg for the kitchen
+*** TODO [#7] Pay Greg for the kitchen
 SCHEDULED: <2026-12-16 Wed>
