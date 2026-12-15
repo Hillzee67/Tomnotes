@@ -5,7 +5,7 @@
 <2026-10-13 Tue 13:47 +7d>
 *** [#0] Duty - Wed Morning Lib
 <2026-10-14 Wed 08:15 +7d>
-*** [#2] Duty - Wed 1st Lunch Nature Play
+*** [#3] Duty - Wed 1st Lunch Nature Play
 <2026-10-14 Wed 13:20 +7d>
 *** [#6] Duty - Thurs 2nd Lunch New Area
 <2026-10-15 Thu 13:47 +7d>
@@ -95,5 +95,5 @@
 <2026-12-14 Mon 17:30>
 *** Staff Do
 <2026-12-18 Fri>
-*** Christmas assembly
+*** [#1] Christmas assembly
 <2026-12-16 Wed 09:00>
