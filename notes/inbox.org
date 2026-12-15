@@ -208,7 +208,7 @@ SCHEDULED: <2026-11-12 Thu>
 SCHEDULED: <2026-11-12 Thu>
 *** DONE Finalise the classes
 SCHEDULED: <2026-11-23 Mon>
-*** TODO [#1] Continue to build the data combiner
+*** TODO [#2] Continue to build the data combiner
 SCHEDULED: <2026-12-17 Thu>
 *** DONE SIM on RTP
 SCHEDULED: <2026-11-23 Mon>
@@ -277,7 +277,7 @@ SCHEDULED: <2026-12-08 Tue>
 SCHEDULED: <2026-12-08 Tue>
 *** TODO [#0] Build a 5 R's student response form
 SCHEDULED: <2026-12-17 Thu>
-*** TODO [#3] Build a parent guide for the 5 R's
+*** TODO [#4] Build a parent guide for the 5 R's
 SCHEDULED: <2026-12-17 Thu>
 *** DONE [#6] Send out a poll for staff meeting things
 SCHEDULED: <2026-12-09 Wed>
@@ -290,14 +290,14 @@ SCHEDULED: <2026-12-10 Thu>
 *** DONE Check with Mel about those reports
 SCHEDULED: <2026-12-09 Wed>
 *** TODO [#1] Work on the Paul Swan Tracker
-SCHEDULED: <2026-12-16 Wed>
+SCHEDULED: <2026-12-17 Thu>
 *** DONE Charge the PA
 SCHEDULED: <2026-12-10 Thu>
 *** DONE [#2] Unplug the PA from charging
 SCHEDULED: <2026-12-14 Mon>
 *** DONE Check dales report again
 SCHEDULED: <2026-12-11 Fri>
-*** TODO [#2] Get the recycle stuff from work
+*** TODO [#3] Get the recycle stuff from work
 SCHEDULED: <2026-12-17 Thu>
 *** DONE [#2] Build the shelves for the stairs cupboard
 SCHEDULED: <2026-12-12 Sat>
