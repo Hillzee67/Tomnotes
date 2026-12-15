@@ -95,3 +95,5 @@
 <2026-12-14 Mon 17:30>
 *** Staff Do
 <2026-12-18 Fri>
+*** Christmas assembly
+<2026-12-16 Wed 09:00>
