@@ -297,8 +297,8 @@ SCHEDULED: <2026-12-10 Thu>
 SCHEDULED: <2026-12-14 Mon>
 *** DONE Check dales report again
 SCHEDULED: <2026-12-11 Fri>
-*** TODO [#3] Get the recycle stuff from work
-SCHEDULED: <2026-12-16 Wed>
+*** TODO [#2] Get the recycle stuff from work
+SCHEDULED: <2026-12-17 Thu>
 *** DONE [#2] Build the shelves for the stairs cupboard
 SCHEDULED: <2026-12-12 Sat>
 *** TODO [#6] Send home the reports
