@@ -289,7 +289,7 @@ SCHEDULED: <2026-12-15 Tue>
 SCHEDULED: <2026-12-10 Thu>
 *** DONE Check with Mel about those reports
 SCHEDULED: <2026-12-09 Wed>
-*** TODO [#2] Work on the Paul Swan Tracker
+*** TODO [#1] Work on the Paul Swan Tracker
 SCHEDULED: <2026-12-16 Wed>
 *** DONE Charge the PA
 SCHEDULED: <2026-12-10 Thu>
@@ -301,9 +301,9 @@ SCHEDULED: <2026-12-11 Fri>
 SCHEDULED: <2026-12-17 Thu>
 *** DONE [#2] Build the shelves for the stairs cupboard
 SCHEDULED: <2026-12-12 Sat>
-*** TODO [#6] Send home the reports
+*** TODO [#4] Send home the reports
 SCHEDULED: <2026-12-16 Wed>
-*** TODO [#7] Get a Secret Santa gift
+*** TODO [#5] Get a Secret Santa gift
 SCHEDULED: <2026-12-16 Wed>
 *** DONE Ironing
 SCHEDULED: <2026-12-13 Sun>
@@ -312,7 +312,7 @@ SCHEDULED: <2026-12-15 Tue>
 *** DONE [#4] Meal prep
 SCHEDULED: <2026-12-15 Tue>
 *** TODO [#2] 5 R's process over update
-SCHEDULED: <2026-12-15 Tue>
+SCHEDULED: <2026-12-16 Wed>
 *** DONE Email Katie Kerr
 SCHEDULED: <2026-12-14 Mon>
 *** DONE Hang the portraits if it's not already done
@@ -321,5 +321,5 @@ SCHEDULED: <2026-12-14 Mon>
 SCHEDULED: <2026-12-15 Tue>
 *** DONE Test the report sending with Kerrie
 SCHEDULED: <2026-12-15 Tue>
-*** TODO [#8] Pay Greg for the kitchen
+*** TODO [#6] Pay Greg for the kitchen
 SCHEDULED: <2026-12-16 Wed>
