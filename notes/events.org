@@ -93,7 +93,7 @@
 <2026-12-08 Tue 08:30>
 *** [#6] Graduation
 <2026-12-14 Mon 17:30>
-*** Staff Do
+*** [#0] Staff Do
 <2026-12-18 Fri>
 *** [#1] Christmas assembly
 <2026-12-16 Wed 09:00>
