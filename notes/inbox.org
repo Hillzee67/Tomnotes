@@ -301,7 +301,7 @@ SCHEDULED: <2026-12-11 Fri>
 SCHEDULED: <2026-12-17 Thu>
 *** DONE [#2] Build the shelves for the stairs cupboard
 SCHEDULED: <2026-12-12 Sat>
-*** TODO [#4] Send home the reports
+*** DONE [#4] Send home the reports
 SCHEDULED: <2026-12-16 Wed>
 *** TODO [#5] Get a Secret Santa gift
 SCHEDULED: <2026-12-16 Wed>
