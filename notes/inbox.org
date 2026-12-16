@@ -323,3 +323,5 @@ SCHEDULED: <2026-12-15 Tue>
 SCHEDULED: <2026-12-15 Tue>
 *** DONE [#7] Pay Greg for the kitchen
 SCHEDULED: <2026-12-16 Wed>
+*** TODO Get the class lists for the turtle tokens
+SCHEDULED: <2026-12-17 Thu>
