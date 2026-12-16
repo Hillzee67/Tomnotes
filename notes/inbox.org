@@ -88,7 +88,7 @@ SCHEDULED: <2026-10-15 Thu>
 SCHEDULED: <2026-10-16 Fri>
 *** DONE Classlists - Convert scores to give one number for numeracy and Literacy
 SCHEDULED: <2026-10-22 Thu>
-*** TODO Intervention Discussion
+*** DONE Intervention Discussion
 - There is no intervention!!
 - The EAs in each room are there as special needs EAs as a priority
 - They are a resource that you need to use as effectively as possible.
