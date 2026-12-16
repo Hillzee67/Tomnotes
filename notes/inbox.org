@@ -303,7 +303,7 @@ SCHEDULED: <2026-12-17 Thu>
 SCHEDULED: <2026-12-12 Sat>
 *** DONE [#4] Send home the reports
 SCHEDULED: <2026-12-16 Wed>
-*** TODO [#5] Get a Secret Santa gift
+*** DONE [#5] Get a Secret Santa gift
 SCHEDULED: <2026-12-16 Wed>
 *** DONE Ironing
 SCHEDULED: <2026-12-13 Sun>
