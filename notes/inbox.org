@@ -277,11 +277,11 @@ SCHEDULED: <2026-12-08 Tue>
 SCHEDULED: <2026-12-08 Tue>
 *** TODO [#0] Build a 5 R's student response form
 SCHEDULED: <2026-12-17 Thu>
-*** TODO [#7] Build a parent guide for the 5 R's
+*** TODO [#6] Build a parent guide for the 5 R's
 SCHEDULED: <2026-12-17 Thu>
 *** DONE [#6] Send out a poll for staff meeting things
 SCHEDULED: <2026-12-09 Wed>
-*** TODO [#5] What data can we collect on the five r's
+*** TODO [#4] What data can we collect on the five r's
 SCHEDULED: <2026-12-17 Thu>
 *** DONE [#1] Collect the token data from class dojo
 SCHEDULED: <2026-12-15 Tue>
@@ -297,7 +297,7 @@ SCHEDULED: <2026-12-10 Thu>
 SCHEDULED: <2026-12-14 Mon>
 *** DONE Check dales report again
 SCHEDULED: <2026-12-11 Fri>
-*** TODO [#6] Get the recycle stuff from work
+*** TODO [#5] Get the recycle stuff from work
 SCHEDULED: <2026-12-17 Thu>
 *** DONE [#2] Build the shelves for the stairs cupboard
 SCHEDULED: <2026-12-12 Sat>
@@ -307,7 +307,7 @@ SCHEDULED: <2026-12-16 Wed>
 SCHEDULED: <2026-12-16 Wed>
 *** DONE Ironing
 SCHEDULED: <2026-12-13 Sun>
-*** TODO [#4] Mowing
+*** TODO [#8] Mowing
 SCHEDULED: <2026-12-17 Thu>
 *** DONE [#4] Meal prep
 SCHEDULED: <2026-12-15 Tue>
