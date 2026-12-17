@@ -303,7 +303,7 @@ SCHEDULED: <2026-12-16 Wed>
 SCHEDULED: <2026-12-16 Wed>
 *** DONE Ironing
 SCHEDULED: <2026-12-13 Sun>
-*** TODO [#6] Mowing
+*** DONE [#6] Mowing
 SCHEDULED: <2026-12-17 Thu>
 *** DONE [#4] Meal prep
 SCHEDULED: <2026-12-15 Tue>
