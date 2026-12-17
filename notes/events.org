@@ -91,3 +91,5 @@
 <2026-12-18 Fri>
 *** [#1] Christmas assembly
 <2026-12-16 Wed 09:00>
+*** Street party
+<2026-12-19 Sat 18:30>
