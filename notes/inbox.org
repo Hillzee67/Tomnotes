@@ -310,7 +310,7 @@ SCHEDULED: <2026-12-13 Sun>
 SCHEDULED: <2026-12-17 Thu>
 *** DONE [#4] Meal prep
 SCHEDULED: <2026-12-15 Tue>
-*** TODO [#2] 5 R's process over update
+*** DONE [#2] 5 R's process over update
 SCHEDULED: <2026-12-17 Thu>
 *** DONE Email Katie Kerr
 SCHEDULED: <2026-12-14 Mon>
