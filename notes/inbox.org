@@ -209,7 +209,6 @@ SCHEDULED: <2026-11-12 Thu>
 *** DONE Finalise the classes
 SCHEDULED: <2026-11-23 Mon>
 *** TODO [#3] Continue to build the data combiner
-SCHEDULED: <2026-12-18 Fri>
 *** DONE SIM on RTP
 SCHEDULED: <2026-11-23 Mon>
 *** TODO Sign up for opt-in Naplan
