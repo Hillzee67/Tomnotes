@@ -276,7 +276,6 @@ SCHEDULED: <2026-12-08 Tue>
 *** DONE Email links ready for the staff meeting
 SCHEDULED: <2026-12-08 Tue>
 *** TODO [#1] Build a 5 R's student response form
-SCHEDULED: <2026-12-17 Thu>
 *** DONE [#4] Build a parent guide for the 5 R's
 SCHEDULED: <2026-12-17 Thu>
 *** DONE [#6] Send out a poll for staff meeting things
