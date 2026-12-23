@@ -332,3 +332,5 @@ SCHEDULED: <2026-12-23 Wed>
 SCHEDULED: <2026-12-23 Wed>
 *** TODO Clean up the back area
 SCHEDULED: <2026-12-23 Wed>
+*** TODO Clean upstairs
+SCHEDULED: <2026-12-23 Wed>
