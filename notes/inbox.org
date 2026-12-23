@@ -338,3 +338,5 @@ SCHEDULED: <2026-12-23 Wed>
 SCHEDULED: <2026-12-23 Wed>
 *** TODO Spudshed for the week
 SCHEDULED: <2026-12-24 Thu>
+*** TODO Work out the tshirts
+SCHEDULED: <2026-12-24 Thu>
