@@ -324,5 +324,5 @@ SCHEDULED: <2026-12-18 Fri>
 *** TODO Build the Resilience Student survey in forms
 *** TODO Finish the Five R's Parent Guide
 *** TODO Fix the dripping tap
-*** TODO Take the bike to the recycle centre
+*** DONE Take the bike to the recycle centre
 SCHEDULED: <2026-12-20 Sun>
