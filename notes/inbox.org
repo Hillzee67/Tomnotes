@@ -326,7 +326,7 @@ SCHEDULED: <2026-12-18 Fri>
 *** TODO Fix the dripping tap
 *** DONE Take the bike to the recycle centre
 SCHEDULED: <2026-12-20 Sun>
-*** TODO Take in the recycling
+*** DONE Take in the recycling
 SCHEDULED: <2026-12-23 Wed>
 *** TODO Check the webber and what is needed
 SCHEDULED: <2026-12-23 Wed>
