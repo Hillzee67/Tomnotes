@@ -334,3 +334,5 @@ SCHEDULED: <2026-12-23 Wed>
 SCHEDULED: <2026-12-23 Wed>
 *** TODO Clean upstairs
 SCHEDULED: <2026-12-23 Wed>
+*** TODO Work out what i need to buy for my Christmas lunch
+SCHEDULED: <2026-12-23 Wed>
