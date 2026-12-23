@@ -328,7 +328,7 @@ SCHEDULED: <2026-12-18 Fri>
 SCHEDULED: <2026-12-20 Sun>
 *** DONE Take in the recycling
 SCHEDULED: <2026-12-23 Wed>
-*** TODO Check the webber and what is needed
+*** DONE Check the webber and what is needed
 SCHEDULED: <2026-12-23 Wed>
 *** TODO Clean up the back area
 SCHEDULED: <2026-12-23 Wed>
