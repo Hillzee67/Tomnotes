@@ -342,3 +342,5 @@ SCHEDULED: <2026-12-24 Thu>
 SCHEDULED: <2026-12-24 Thu>
 *** DONE Wrap Lete's stuff
 SCHEDULED: <2026-12-23 Wed>
+*** TODO Get out $180 cash for christmas
+SCHEDULED: <2026-12-24 Thu>
