@@ -330,7 +330,7 @@ SCHEDULED: <2026-12-20 Sun>
 SCHEDULED: <2026-12-23 Wed>
 *** DONE Check the webber and what is needed
 SCHEDULED: <2026-12-23 Wed>
-*** TODO Clean up the back area
+*** DONE Clean up the back area
 SCHEDULED: <2026-12-23 Wed>
 *** DONE Clean upstairs
 SCHEDULED: <2026-12-23 Wed>
