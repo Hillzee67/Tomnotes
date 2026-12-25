@@ -334,7 +334,7 @@ SCHEDULED: <2026-12-23 Wed>
 SCHEDULED: <2026-12-23 Wed>
 *** DONE Clean upstairs
 SCHEDULED: <2026-12-23 Wed>
-*** TODO Work out what i need to buy for my Christmas lunch
+*** DONE Work out what i need to buy for my Christmas lunch
 SCHEDULED: <2026-12-23 Wed>
 *** TODO Spudshed for the week
 SCHEDULED: <2026-12-24 Thu>
