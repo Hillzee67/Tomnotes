@@ -344,7 +344,7 @@ SCHEDULED: <2026-12-24 Thu>
 SCHEDULED: <2026-12-23 Wed>
 *** DONE Get out $180 cash for christmas
 SCHEDULED: <2026-12-24 Thu>
-*** TODO Get Beths a $100 jb hifi giftcard
+*** DONE Get Beths a $100 jb hifi giftcard
 SCHEDULED: <2026-12-24 Thu>
 *** TODO Bring the biscough balls.
 SCHEDULED: <2026-12-25 Fri>
