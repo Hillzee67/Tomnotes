@@ -346,5 +346,5 @@ SCHEDULED: <2026-12-23 Wed>
 SCHEDULED: <2026-12-24 Thu>
 *** DONE Get Beths a $100 jb hifi giftcard
 SCHEDULED: <2026-12-24 Thu>
-*** TODO Bring the biscough balls.
+*** DONE Bring the biscough balls.
 SCHEDULED: <2026-12-25 Fri>
