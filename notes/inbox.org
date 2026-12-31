@@ -348,7 +348,7 @@ SCHEDULED: <2026-12-24 Thu>
 SCHEDULED: <2026-12-24 Thu>
 *** DONE Bring the biscough balls.
 SCHEDULED: <2026-12-25 Fri>
-*** TODO Power cables from the caravan
-SCHEDULED: <2026-12-26 Sat>
-*** TODO [#0] Ant powder
+*** TODO [#0] Power cables from the caravan
+SCHEDULED: <2026-12-31 Thu>
+*** TODO [#1] Ant powder
 SCHEDULED: <2026-12-31 Thu>
