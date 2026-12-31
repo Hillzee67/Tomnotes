@@ -354,3 +354,5 @@ SCHEDULED: <2026-12-31 Thu>
 SCHEDULED: <2026-12-31 Thu>
 *** TODO Replace the tap in the kids bathroom
 SCHEDULED: <2026-12-31 Thu>
+*** TODO Charge the battery on Reagan's car
+SCHEDULED: <2026-12-31 Thu>
