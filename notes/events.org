@@ -108,3 +108,5 @@
 <2027-01-20 Wed 15:00>
 *** Dentist
 <2027-01-27 Wed 13:20>
+*** New Year's Day Dinner @ Nannas
+<2027-01-01 Fri 17:00>
