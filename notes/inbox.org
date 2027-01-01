@@ -352,7 +352,7 @@ SCHEDULED: <2026-12-25 Fri>
 SCHEDULED: <2026-12-31 Thu>
 *** TODO [#1] Ant powder
 SCHEDULED: <2026-12-31 Thu>
-*** TODO Replace the tap in the kids bathroom
+*** DONE Replace the tap in the kids bathroom
 SCHEDULED: <2026-12-31 Thu>
 *** TODO Charge the battery on Reagan's car
 SCHEDULED: <2026-12-31 Thu>
